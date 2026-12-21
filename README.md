@@ -27,6 +27,14 @@
 
 Shotta lives in your Mac menu bar. Capture a screen or open an image, add a note, and blur sensitive details before you copy or save. Editing and text recognition happen on your Mac.
 
+## New in v1.4.0
+
+- Choose Copy, Annotate, or Save right next to your selection, then drag the corner preview into any app.
+- Capture buttons and recent captures at the top of the menu bar menu.
+- The editor opens on the display you are working on, with the toolbar on top and history on the left.
+
+See the [v1.4.0 changelog](CHANGELOG.md#140--2026-12-21) for details.
+
 ## New in v1.3.1
 
 - Set blur and mosaic strength with a 1–100 slider, or type a number.

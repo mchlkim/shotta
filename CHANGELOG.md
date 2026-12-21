@@ -4,6 +4,30 @@ All notable changes to Shotta releases are documented here. The latest release
 metadata is also published in [downloads/latest.json](downloads/latest.json), and
 downloadable builds are attached to each [GitHub Release](https://github.com/mchlkim/shotta/releases).
 
+## [1.4.0] — 2026-12-21
+
+### Added
+
+- Capture action bar: after selecting a region, choose Copy, Annotate, or Save next to the selection. `Return` or `⌘C` copies, `⌘Return` opens the editor, `⌘S` saves.
+- Preview card: after copying or saving, a preview appears in the bottom-right corner. Drag it into another app, or annotate, save, or show it in Finder.
+- The menu bar menu starts with Region, Window, and Full Screen capture buttons with their shortcuts, followed by your four most recent captures.
+
+### Changed
+
+- The editor toolbar always sits at the top centre and the history panel on the left. The editor's minimum height is now 560 pt.
+- Rectangle/ellipse and arrow/line share one toolbar button each. Click the active button again or right-click it to choose the shape.
+- Settings: the capture-completion and toolbar-position settings are replaced by one "Copy right after selecting" switch (off by default). Turn it on to skip the action bar.
+
+### Fixed
+
+- With several displays, the editor opened on a display other than the one you captured, or larger than that display. It now opens on the display under the pointer.
+- When the editor was on another Space, opening it switched Spaces. The window now moves to the current Space.
+
+### Validation and distribution
+
+- App tests: 495 run, 1 skipped, 0 failures. Core tests: 186 passed. Packaging tests: 20 passed.
+- ZIP and DMG contain the same signed 1.4.0 (build 133) app, with a signed Sparkle update archive. macOS 26+, Apple Silicon; existing local development signature, not Apple-notarized.
+
 ## [1.3.1] — 2026-10-29
 
 ### Changed
