@@ -27,6 +27,13 @@
 
 Shotta lives in your Mac menu bar. Capture a screen or open an image, add a note, and blur sensitive details before you copy or save. Editing and text recognition happen on your Mac.
 
+## New in v1.4.5
+
+- Icons look the same in every language; the text tool is a "T".
+- The eyedropper loupe sits right on the pointer.
+
+See the [v1.4.5 changelog](CHANGELOG.md#145--2026-12-21) for details.
+
 ## New in v1.4.4
 
 - Check for Updates opens the update window directly, with release notes.

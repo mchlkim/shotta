@@ -4,6 +4,18 @@ All notable changes to Shotta releases are documented here. The latest release
 metadata is also published in [downloads/latest.json](downloads/latest.json), and
 downloadable builds are attached to each [GitHub Release](https://github.com/mchlkim/shotta/releases).
 
+## [1.4.5] — 2026-12-21
+
+### Fixed
+
+- The text tool icon showed "가" in Korean. It is a "T" in every language now, and no other icon changes with the app language.
+- The eyedropper loupe is centred on the pointer: its centre cell is the pixel a click picks, and the pointer is hidden while sampling.
+
+### Validation and distribution
+
+- App tests: 539 run, 1 skipped, 0 failures. Core tests: 212 passed. Packaging tests: 21 passed. The packaged app, launched off-screen, passed a pointer-free smoke QA of the menu, action bar, copy, preview, save, and editor twice.
+- ZIP and DMG contain the same signed 1.4.5 (build 138) app, with a signed Sparkle update archive whose appcast entry embeds the release notes. macOS 26+, Apple Silicon; existing local development signature, not Apple-notarized.
+
 ## [1.4.4] — 2026-12-21
 
 ### Changed
