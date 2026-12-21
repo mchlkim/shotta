@@ -3,13 +3,13 @@
     <channel>
         <title>Shotta</title>
         <item>
-            <title>1.4.0</title>
-            <pubDate>Mon, 21 Dec 2026 09:47:37 +0900</pubDate>
-            <sparkle:version>133</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <title>1.4.1</title>
+            <pubDate>Mon, 21 Dec 2026 11:33:15 +0900</pubDate>
+            <sparkle:version>134</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/mchlkim/shotta/releases/download/v1.4.0/Shotta.app.zip" length="2117971" type="application/octet-stream" sparkle:edSignature="BFAzWYiJ4b86J8NnkwxY2DYz8kmx7ELxwXHTriZ5oZIG/+ljYlWZJiCuveVx0CxgcOw0/VMGPE3koc98S4HVBw=="/>
+            <enclosure url="https://github.com/mchlkim/shotta/releases/download/v1.4.1/Shotta.app.zip" length="2145284" type="application/octet-stream" sparkle:edSignature="dduGEXajwnPi/YbEol2mrkGLRDSgznXwhp+dApH8wHhiFmNXj7enYjKUNsnI+w11dSflLlXQTLkm3JMl1fn1Dg=="/>
         </item>
     </channel>
 </rss>

@@ -4,6 +4,25 @@ All notable changes to Shotta releases are documented here. The latest release
 metadata is also published in [downloads/latest.json](downloads/latest.json), and
 downloadable builds are attached to each [GitHub Release](https://github.com/mchlkim/shotta/releases).
 
+## [1.4.1] — 2026-12-21
+
+### Added
+
+- Settings → General → **After capture** chooses what happens when a selection is finished: Choose with action bar (default), Open editor, Copy to clipboard, or Open editor and copy to clipboard. A "Copy to clipboard" or "Open editor and copy to clipboard" choice from 1.3 comes back.
+- An update card appears in the top-right corner when a new version is out, with Install, What's New, and Later. A version you answered is not announced again, and the card hides during captures so it never lands in a screenshot. It takes effect from the release after 1.4.1.
+
+### Fixed
+
+- The Region, Window, and Full Screen buttons at the top of the menu bar menu showed as an empty strip.
+- The toolbar covered the top of the image when the editor first opened.
+- The Copy button on the capture action bar and the Install button on the update card show in the accent colour.
+- The button tooltip stayed visible under the shape menu (rectangle/ellipse, arrow/line).
+
+### Validation and distribution
+
+- App tests: 515 run, 1 skipped, 0 failures. Core tests: 198 passed. Packaging tests: 20 passed. The packaged app passed a pointer-free smoke QA of the menu, action bar, copy, preview, save, and editor.
+- ZIP and DMG contain the same signed 1.4.1 (build 134) app, with a signed Sparkle update archive. macOS 26+, Apple Silicon; existing local development signature, not Apple-notarized.
+
 ## [1.4.0] — 2026-12-21
 
 ### Added

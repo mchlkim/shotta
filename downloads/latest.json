@@ -1,31 +1,31 @@
 {
   "artifacts" : {
     "dmg" : {
-      "downloadUrl" : "https:\/\/github.com\/mchlkim\/shotta\/releases\/download\/v1.4.0\/Shotta.dmg",
+      "downloadUrl" : "https:\/\/github.com\/mchlkim\/shotta\/releases\/download\/v1.4.1\/Shotta.dmg",
       "fileName" : "Shotta.dmg",
       "latestDownloadUrl" : "https:\/\/github.com\/mchlkim\/shotta\/releases\/latest\/download\/Shotta.dmg",
       "path" : "downloads\/Shotta.dmg",
-      "sha256" : "950e0a122e893d8aeae8dbee15de91271330de400c4337d890c7d08401d636d3",
-      "sizeBytes" : 2459893
+      "sha256" : "fcddd8d38d05e2d18e3ead605c6d8ad4cb43e4550d7f6b1cec61effb7ff1a355",
+      "sizeBytes" : 2491247
     },
     "zip" : {
-      "downloadUrl" : "https:\/\/github.com\/mchlkim\/shotta\/releases\/download\/v1.4.0\/Shotta.app.zip",
+      "downloadUrl" : "https:\/\/github.com\/mchlkim\/shotta\/releases\/download\/v1.4.1\/Shotta.app.zip",
       "fileName" : "Shotta.app.zip",
       "latestDownloadUrl" : "https:\/\/github.com\/mchlkim\/shotta\/releases\/latest\/download\/Shotta.app.zip",
       "path" : "downloads\/Shotta.app.zip",
-      "sha256" : "e906481578d95fd58335d9f7bc9ca3fdffaa68bf78c2edb83305ba1bd0f476ef",
-      "sizeBytes" : 2117971
+      "sha256" : "5e68f48a08147141f712bd744e87b288fcfb298df8cf0b9891c19dccb9341cdd",
+      "sizeBytes" : 2145284
     }
   },
-  "buildNumber" : "133",
+  "buildNumber" : "134",
   "fileName" : "Shotta.app.zip",
   "minimumSystemVersion" : "26.0",
   "path" : "downloads\/Shotta.app.zip",
-  "publishedAt" : "2026-12-21T00:47:25Z",
-  "releaseTag" : "v1.4.0",
-  "releaseUrl" : "https:\/\/github.com\/mchlkim\/shotta\/releases\/tag\/v1.4.0",
+  "publishedAt" : "2026-12-21T02:32:58Z",
+  "releaseTag" : "v1.4.1",
+  "releaseUrl" : "https:\/\/github.com\/mchlkim\/shotta\/releases\/tag\/v1.4.1",
   "schema" : 1,
-  "sha256" : "e906481578d95fd58335d9f7bc9ca3fdffaa68bf78c2edb83305ba1bd0f476ef",
-  "sizeBytes" : 2117971,
-  "version" : "1.4.0"
+  "sha256" : "5e68f48a08147141f712bd744e87b288fcfb298df8cf0b9891c19dccb9341cdd",
+  "sizeBytes" : 2145284,
+  "version" : "1.4.1"
 }
