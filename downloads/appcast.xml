@@ -3,18 +3,17 @@
     <channel>
         <title>Shotta</title>
         <item>
-            <title>1.4.5</title>
-            <pubDate>Mon, 21 Dec 2026 17:09:40 +0900</pubDate>
-            <sparkle:version>138</sparkle:version>
-            <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
+            <title>1.4.6</title>
+            <pubDate>Mon, 21 Dec 2026 17:50:12 +0900</pubDate>
+            <sparkle:version>139</sparkle:version>
+            <sparkle:shortVersionString>1.4.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 수정
+            <description sparkle:format="markdown"><![CDATA[## 바뀐 점
 
-- 텍스트 도구 아이콘이 한국어에서 "가"로 보이던 문제를 고쳤습니다. 이제 어떤 언어에서도 "T"로 보이고, 다른 아이콘도 언어에 따라 모양이 바뀌지 않습니다.
-- 스포이드 돋보기가 커서 위치를 가운데로 따라갑니다. 돋보기 가운데 칸이 클릭할 픽셀이고, 스포이드를 쓰는 동안에는 커서를 숨깁니다.
+- 메뉴바 메뉴에서 최근 캡처 썸네일 줄을 뺐습니다. 캡처 모드 버튼 바로 아래가 "에디터 열기"이고, 지난 캡처는 에디터의 히스토리에서 열 수 있습니다.
 ]]></description>
-            <enclosure url="https://github.com/mchlkim/shotta/releases/download/v1.4.5/Shotta.app.zip" length="2193557" type="application/octet-stream" sparkle:edSignature="BLwKcJr5EXFKcgUOw++q7bhklN1Gx45EJNEypB1SliiI0Li5NVQQN/iEkMOnvvX0ZT//sFyaV6h5kXec8JSqBg=="/>
+            <enclosure url="https://github.com/mchlkim/shotta/releases/download/v1.4.6/Shotta.app.zip" length="2179705" type="application/octet-stream" sparkle:edSignature="b8a9g6YirA2Go+EUI4yhLIK00x3cNRfDruK7DvlI75W0/RrdAgoJHOQTYGV3YeoBZzbYJcvdzbmjS/KlZONkAg=="/>
         </item>
     </channel>
 </rss>

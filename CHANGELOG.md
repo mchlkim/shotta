@@ -4,6 +4,17 @@ All notable changes to Shotta releases are documented here. The latest release
 metadata is also published in [downloads/latest.json](downloads/latest.json), and
 downloadable builds are attached to each [GitHub Release](https://github.com/mchlkim/shotta/releases).
 
+## [1.4.6] — 2026-12-21
+
+### Changed
+
+- The menu bar menu no longer has the row of recent capture thumbnails. Open Editor follows the capture buttons directly; earlier captures open from the editor's history.
+
+### Validation and distribution
+
+- App tests: 536 run, 1 skipped, 0 failures. Core tests: 212 passed. Packaging tests: 21 passed. The packaged app, launched off-screen, passed a pointer-free smoke QA of the menu, action bar, copy, preview, save, and editor twice.
+- ZIP and DMG contain the same signed 1.4.6 (build 139) app, with a signed Sparkle update archive whose appcast entry embeds the release notes. macOS 26+, Apple Silicon; existing local development signature, not Apple-notarized.
+
 ## [1.4.5] — 2026-12-21
 
 ### Fixed
