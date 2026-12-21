@@ -3,13 +3,22 @@
     <channel>
         <title>Shotta</title>
         <item>
-            <title>1.4.3</title>
-            <pubDate>Mon, 21 Dec 2026 15:34:34 +0900</pubDate>
-            <sparkle:version>136</sparkle:version>
-            <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+            <title>1.4.4</title>
+            <pubDate>Mon, 21 Dec 2026 16:11:53 +0900</pubDate>
+            <sparkle:version>137</sparkle:version>
+            <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/mchlkim/shotta/releases/download/v1.4.3/Shotta.app.zip" length="2172727" type="application/octet-stream" sparkle:edSignature="z46B3ORj9Vb9yTLVy3VKwAH83rTwZBrk1wMVhqisqyUNO6m1pi/SaVMeA5Y0gLiHXuUEzHWN7Uwj7mPj8cEPAQ=="/>
+            <description sparkle:format="markdown"><![CDATA[## 바뀐 점
+
+- 메뉴바의 "업데이트 확인…"을 누르면 설정 창 대신 업데이트 창이 바로 뜹니다. 새 버전이 있으면 그 창에서 설치하고 다시 실행할 수 있습니다. 업데이트 창은 시스템 언어로 나오고, 이번 버전부터 변경 내용도 함께 보입니다.
+- 색상 스포이드를 새로 만들었습니다. 커서를 움직여도 끊기지 않고, 돋보기에 픽셀 격자와 고를 픽셀, 색상 값(HEX)이 보입니다. 클릭하면 고르고 Esc나 오른쪽 클릭으로 취소합니다.
+
+## 수정
+
+- 에디터에서 옵션 바가 두 개 겹쳐 뜨던 문제를 고쳤습니다. 이제 옵션 바는 한 번에 하나만 뜨고, 객체를 누르면 그 객체의 옵션 바로 바뀝니다.
+]]></description>
+            <enclosure url="https://github.com/mchlkim/shotta/releases/download/v1.4.4/Shotta.app.zip" length="2188998" type="application/octet-stream" sparkle:edSignature="LSP58SG5fuOjlgcIBGb64F9GTFqPkfr3aMbTPGLGhaK0iEiAiX2enYi1FjXGA3Q7GWfA0OMH3736eMnm6AbXBQ=="/>
         </item>
     </channel>
 </rss>

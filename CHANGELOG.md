@@ -4,6 +4,22 @@ All notable changes to Shotta releases are documented here. The latest release
 metadata is also published in [downloads/latest.json](downloads/latest.json), and
 downloadable builds are attached to each [GitHub Release](https://github.com/mchlkim/shotta/releases).
 
+## [1.4.4] — 2026-12-21
+
+### Changed
+
+- Check for Updates in the menu bar opens the update window directly instead of Settings. When a new version is out you can install it and relaunch from that window. The window follows the system language and now shows the release notes.
+- A new colour eyedropper: the screen is captured once when it opens, so the loupe follows the pointer without stutter. The loupe shows a pixel grid, the pixel that will be picked, and its hex value. Click picks; Escape or a right click cancels.
+
+### Fixed
+
+- Two options bars could open on top of each other in the editor. Only one opens now, and clicking an object switches to that object's bar.
+
+### Validation and distribution
+
+- App tests: 535 run, 1 skipped, 0 failures. Core tests: 209 passed. Packaging tests: 21 passed. The packaged app, launched off-screen, passed a pointer-free smoke QA of the menu, action bar, copy, preview, save, and editor.
+- ZIP and DMG contain the same signed 1.4.4 (build 137) app, with a signed Sparkle update archive whose appcast entry embeds the release notes. macOS 26+, Apple Silicon; existing local development signature, not Apple-notarized.
+
 ## [1.4.3] — 2026-12-21
 
 ### Fixed
