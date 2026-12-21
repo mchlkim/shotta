@@ -4,6 +4,25 @@ All notable changes to Shotta releases are documented here. The latest release
 metadata is also published in [downloads/latest.json](downloads/latest.json), and
 downloadable builds are attached to each [GitHub Release](https://github.com/mchlkim/shotta/releases).
 
+## [1.4.2] — 2026-12-21
+
+### Changed
+
+- The editor history is a full-height sidebar on the left, with the window buttons inside it. Its header shows "Today" and that day's capture count, earlier days get their own section, and each thumbnail shows its capture time and pixel size.
+- History toggle, tools, undo, zoom, and Save/Copy share one row at the top of the window. Save and Copy carry labels, with Copy as the accent button. A colour dot at the end of the tools shows the colour for the next annotation and opens the palette.
+- Shape options appear in one row right under the toolbar: colours and a stroke-width slider. You can still type an exact width.
+- The capture time (or the imported file's name), pixel size, and scale show at the bottom centre of the editor.
+- The minimum editor width is 1150 pt so the toolbar fits on one row.
+
+### Fixed
+
+- Showing or hiding the history moves the image to the centre of the free area right away.
+
+### Validation and distribution
+
+- App tests: 525 run, 1 skipped, 0 failures. Core tests: 201 passed. Packaging tests: 20 passed. The packaged app, launched off-screen, passed a pointer-free smoke QA of the menu, action bar, copy, preview, save, and editor.
+- ZIP and DMG contain the same signed 1.4.2 (build 135) app, with a signed Sparkle update archive. macOS 26+, Apple Silicon; existing local development signature, not Apple-notarized.
+
 ## [1.4.1] — 2026-12-21
 
 ### Added
