@@ -4,6 +4,17 @@ All notable changes to Shotta releases are documented here. The latest release
 metadata is also published in [downloads/latest.json](downloads/latest.json), and
 downloadable builds are attached to each [GitHub Release](https://github.com/mchlkim/shotta/releases).
 
+## [1.4.3] — 2026-12-21
+
+### Fixed
+
+- Live Text in the editor reported recognised lines with no characters as Accessibility elements with an infinite frame. They could not be pointed at or read, and tools that convert frames to integers could stop. VoiceOver and other Accessibility tools now see only readable lines. Nothing changes on screen.
+
+### Validation and distribution
+
+- App tests: 528 run, 1 skipped, 0 failures. Core tests: 201 passed. Packaging tests: 20 passed. The packaged app, launched off-screen, passed a pointer-free smoke QA of the menu, action bar, copy, preview, save, and editor.
+- ZIP and DMG contain the same signed 1.4.3 (build 136) app, with a signed Sparkle update archive. macOS 26+, Apple Silicon; existing local development signature, not Apple-notarized.
+
 ## [1.4.2] — 2026-12-21
 
 ### Changed
